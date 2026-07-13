@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LOGIN FORM</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+
+<style>
+
+body{
+    background:#000;
+}
+
+
+.login-box{
+    background:#111;
+    padding:35px;
+    border:1px solid #333;
+    border-radius:10px;
+}
+
+
+.login-box h2{
+    color:#b300ff;
+    font-weight:bold;
+}
+
+
+.form-label{
+    color:#fff;
+}
+
+
+.form-control{
+    background:#000;
+    color:#fff;
+    border:1px solid #555;
+    padding:10px;
+}
+
+
+.form-control:focus{
+    background:#000;
+    color:#fff;
+    border-color:#b300ff;
+    box-shadow:none;
+}
+
+
+.form-control::placeholder{
+    color:#888;
+}
+
+
+.input-group-text{
+
+    background:#000;
+    color:#b300ff;
+    border:1px solid #555;
+    cursor:pointer;
+
+}
+
+
+.theme-btn{
+
+    background:#b300ff;
+    color:white;
+    border:none;
+    font-weight:600;
+
+}
+
+
+.theme-btn:hover{
+
+    background:white;
+    color:#b300ff;
+
+}
+
+
+.error{
+
+    color:red;
+    font-size:13px;
+    display:block;
+    margin-top:5px;
+
+}
+
+
+a{
+
+    color:#b300ff;
+    text-decoration:none;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container py-5">
+
+
+<div class="row justify-content-center">
+
+
+<div class="col-md-5">
+
+
+<div class="login-box">
+
+
+<h2 class="text-center mb-4">
+Login
+</h2>
+
+
+
+<form id="loginForm">
+
+
+
+<div class="mb-3">
+
+<label class="form-label">
+Email
+</label>
+
+
+<input 
+type="email"
+id="email"
+class="form-control"
+placeholder="Enter Email">
+
+
+<small id="emailError" class="error"></small>
+
+
+</div>
+
+
+
+
+<div class="mb-3">
+
+
+<label class="form-label">
+Password
+</label>
+
+
+
+<div class="input-group">
+
+
+<input 
+type="password"
+id="password"
+class="form-control"
+placeholder="Enter Password">
+
+
+<span class="input-group-text" id="togglePassword">
+
+<i class="fa-solid fa-eye"></i>
+
+</span>
+
+
+</div>
+
+
+<small id="passwordError" class="error"></small>
+
+
+</div>
+
+
+
+<button class="btn theme-btn w-100">
+
+Login
+
+</button>
+
+
+
+</form>
+
+
+
+<p class="text-center mt-3 text-light">
+
+Don't have account?
+
+<a href="register.html">
+Register
+</a>
+
+
+</p>
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+<script>
+
+
+$(document).ready(function(){
+
+
+
+$(".form-control").keyup(function(){
+
+    $(".error").text("");
+
+});
+
+
+
+
+// password show hide
+
+$("#togglePassword").click(function(){
+
+
+let input=$("#password");
+
+let icon=$(this).find("i");
+
+
+if(input.attr("type")=="password"){
+
+
+input.attr("type","text");
+
+
+icon.removeClass("fa-eye");
+
+icon.addClass("fa-eye-slash");
+
+
+}
+
+else{
+
+
+input.attr("type","password");
+
+
+icon.removeClass("fa-eye-slash");
+
+icon.addClass("fa-eye");
+
+
+}
+
+
+});
+
+
+
+
+
+$("#loginForm").submit(function(e){
+
+
+e.preventDefault();
+
+
+
+$(".error").text("");
+
+
+
+let email=$("#email").val().trim();
+
+let password=$("#password").val();
+
+
+
+let valid=true;
+
+
+
+if(email==""){
+
+
+$("#emailError").text("Email is required");
+
+valid=false;
+
+
+}
+
+
+
+if(password==""){
+
+
+$("#passwordError").text("Password is required");
+
+valid=false;
+
+
+}
+
+
+
+if(valid==false){
+
+return;
+
+}
+
+
+
+
+let user=JSON.parse(localStorage.getItem("user"));
+
+
+
+
+
+if(user==null){
+
+
+Swal.fire({
+
+icon:"error",
+
+title:"No Account Found",
+
+text:"Please register first.",
+
+background:"#111",
+
+color:"#fff",
+
+confirmButtonColor:"#b300ff"
+
+});
+
+
+return;
+
+
+}
+
+
+
+
+if(email == user.email && password == user.password){
+
+
+
+localStorage.setItem("login","true");
+
+
+
+Swal.fire({
+
+icon:"success",
+
+title:"Login Successful",
+
+text:"Welcome to BrightWorld",
+
+background:"#111",
+
+color:"#fff",
+
+confirmButtonColor:"#b300ff"
+
+
+}).then(()=>{
+
+
+window.location.href="index.html";
+
+
+});
+
+
+
+}
+
+else{
+
+
+$("#emailError").text("Wrong email or password");
+
+$("#passwordError").text("Wrong email or password");
+
+
+}
+
+
+
+});
+
+
+
+});
+
+
+
+</script>
+
+
+</body>
+</html>

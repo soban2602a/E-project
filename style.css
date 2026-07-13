@@ -1,0 +1,826 @@
+/* ===============================
+   EXTRA PROFESSIONAL ENHANCEMENTS
+   BrightWorld Theme
+================================ */
+
+
+/* Smooth page feel */
+*{
+    scroll-behavior:smooth;
+}
+
+
+/* ===============================
+   NAVBAR ANIMATION
+================================ */
+
+.nav-link{
+    position:relative;
+    transition:.4s ease;
+}
+
+
+.nav-link::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#b300ff;
+    bottom:0;
+    left:50%;
+    transition:.4s;
+       display:none;
+}
+
+
+
+
+
+
+/* ===============================
+   DROPDOWN EFFECT
+================================ */
+
+.dropdown-menu{
+    border:1px solid #b300ff;
+    animation:drop .4s ease;
+}
+
+
+@keyframes drop{
+
+from{
+    opacity:0;
+    transform:translateY(-15px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+
+
+/* ===============================
+   PRODUCT CARDS
+================================ */
+
+
+.card{
+
+    overflow:hidden;
+    position:relative;
+    border-radius:15px;
+    box-shadow:0 0 0 transparent;
+    transition:.5s ease;
+
+}
+
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:-100%;
+
+width:100%;
+height:5px;
+
+background:#b300ff;
+
+transition:.5s;
+
+}
+
+
+.card:hover::before{
+
+left:0;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:
+0 0 20px rgba(179,0,255,.5),
+0 0 40px rgba(179,0,255,.2);
+
+}
+
+
+
+/* IMAGE ZOOM */
+
+
+.card img{
+
+transition:.6s ease;
+
+}
+
+
+.card:hover img{
+
+transform:scale(1.08);
+
+}
+
+
+
+/* CARD TITLE */
+
+
+.card-title{
+
+transition:.4s;
+
+}
+
+
+.card:hover .card-title{
+
+color:#b300ff;
+
+text-shadow:0 0 10px #b300ff;
+
+}
+
+
+
+/* ===============================
+PRICE TAG
+================================ */
+
+
+.price-tag{
+
+display:inline-block;
+
+margin-top:10px;
+
+padding:7px 18px;
+
+background:#b300ff;
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+border-radius:30px;
+
+transition:.4s ease;
+
+box-shadow:0 0 10px rgba(179,0,255,.5);
+
+}
+
+
+.price-tag:hover{
+
+background:white;
+
+color:#b300ff;
+
+transform:scale(1.1);
+
+box-shadow:
+0 0 20px #b300ff;
+
+}
+
+
+
+/* Cart icon inside card */
+
+
+.price{
+
+font-size:20px;
+
+margin-left:15px;
+
+transition:.4s;
+
+}
+
+
+.price:hover{
+
+color:white!important;
+
+transform:translateY(-5px) scale(1.2);
+
+text-shadow:0 0 15px #b300ff;
+
+}
+
+
+
+/* ===============================
+   LOGIN REGISTER BUTTON
+================================ */
+
+
+.theme-btn{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.theme-btn::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:-100%;
+
+width:100%;
+height:100%;
+
+background:white;
+
+opacity:.2;
+
+transition:.5s;
+
+}
+
+
+.theme-btn:hover::before{
+
+left:100%;
+
+}
+
+
+
+/* ===============================
+   CART ANIMATION
+================================ */
+
+
+.cart-btn{
+
+animation:pulse 3s infinite;
+
+}
+
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:0 0 0 0 rgba(179,0,255,.5);
+
+}
+
+
+70%{
+
+box-shadow:0 0 0 15px rgba(179,0,255,0);
+
+}
+
+
+100%{
+
+box-shadow:0 0 0 0 rgba(179,0,255,0);
+
+}
+
+}
+
+
+
+/* ===============================
+   FOOTER ANIMATION
+================================ */
+
+
+.footer-box{
+
+transition:.4s;
+
+}
+
+
+.footer-box:hover{
+
+transform:translateY(-8px);
+
+}
+
+
+.footer-box h2,
+.footer-box h3{
+
+transition:.4s;
+
+}
+
+
+.footer-box:hover h2,
+.footer-box:hover h3{
+
+text-shadow:0 0 15px #b300ff;
+
+}
+
+
+
+/* ===============================
+SOCIAL ICONS
+================================ */
+
+
+.social-icons a{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.social-icons a::before{
+
+content:"";
+
+position:absolute;
+
+width:0;
+height:0;
+
+background:#fff;
+
+border-radius:50%;
+
+transition:.5s;
+
+}
+
+
+.social-icons a:hover::before{
+
+width:100px;
+height:100px;
+
+opacity:.15;
+
+}
+
+
+
+.social-icons a:hover{
+
+box-shadow:
+0 0 20px #b300ff,
+0 0 40px #b300ff;
+
+}
+
+
+
+/* ===============================
+   FEEDBACK BUTTON
+================================ */
+
+
+.feedback-btn{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.feedback-btn:hover{
+
+box-shadow:0 0 20px #b300ff;
+
+}
+
+
+
+/* ===============================
+   SCROLL REVEAL FEEL
+================================ */
+
+
+.card{
+
+animation:cardShow .7s ease both;
+
+}
+
+
+@keyframes cardShow{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* ===============================
+   MOBILE FIX
+================================ */
+
+
+@media(max-width:768px){
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+.price-tag{
+
+font-size:16px;
+
+}
+
+}
+/* ===============================
+   PRODUCT PRICE & CART FINAL FIX
+================================ */
+
+
+.card-body{
+    position:relative;
+    padding-bottom:65px;
+}
+
+
+/* Price style */
+
+.price-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#b300ff;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    padding:6px 18px;
+
+    border-radius:25px;
+
+    position:absolute;
+
+    bottom:20px;
+
+    left:20px;
+
+    transition:.3s ease;
+
+}
+
+
+
+.price-tag:hover{
+
+    background:white;
+
+    color:#b300ff;
+
+    box-shadow:0 0 15px #b300ff;
+
+}
+
+
+
+/* Cart button */
+
+.card-body .price,
+.card-body button.price{
+
+
+    width:42px;
+
+    height:42px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    background:#111;
+
+    color:#b300ff;
+
+
+    border:2px solid #b300ff;
+
+
+    border-radius:50%;
+
+
+    position:absolute;
+
+
+    right:20px;
+
+    bottom:20px;
+
+
+    padding:0;
+
+
+    font-size:17px;
+
+
+    transition:.4s ease;
+
+
+}
+
+
+
+/* Cart hover */
+
+.card-body .price:hover,
+.card-body button.price:hover{
+
+
+    background:#b300ff;
+
+    color:white;
+
+
+    transform:translateY(-5px) scale(1.1);
+
+
+    box-shadow:0 0 18px #b300ff;
+
+
+}
+
+
+
+/* Remove bootstrap button effects */
+
+.card-body button.price{
+
+    text-decoration:none;
+
+}
+#cart-toast{
+    position:fixed;
+    top:25px;
+    right:-350px;
+    background:#111;
+    color:#fff;
+    border-left:5px solid #b300ff;
+    padding:15px 25px;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(179,0,255,.4);
+    font-size:16px;
+    font-weight:600;
+    z-index:99999;
+    transition:.5s;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+#cart-toast.show{
+    right:20px;
+}
+
+#cart-toast i{
+    color:#b300ff;
+    font-size:22px;
+}
+
+@media(max-width:768px){
+
+#cart-toast{
+    width:90%;
+    left:5%;
+    right:auto;
+    top:-100px;
+    justify-content:center;
+}
+
+#cart-toast.show{
+    top:20px;
+}
+
+}
+/* CART POPUP */
+
+
+.cart-popup{
+
+position:fixed;
+
+top:30px;
+
+right:-450px;
+
+width:360px;
+
+background:#111;
+
+border:2px solid #b300ff;
+
+border-radius:15px;
+
+padding:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+color:white;
+
+z-index:99999;
+
+box-shadow:0 0 25px #b300ff;
+
+transition:.5s;
+
+
+}
+
+
+
+.cart-popup.active{
+
+right:30px;
+
+}
+
+
+
+.cart-popup img{
+
+width:75px;
+
+height:75px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+
+
+.cart-popup h3{
+
+font-size:18px;
+
+color:#b300ff;
+
+margin:0;
+
+}
+
+
+
+.cart-popup p{
+
+font-size:14px;
+
+margin:5px 0;
+
+}
+
+
+
+.cart-popup strong{
+
+color:white;
+
+}
+
+
+
+.cart-popup a{
+
+background:#b300ff;
+
+color:white;
+
+padding:8px 12px;
+
+border-radius:20px;
+
+text-decoration:none;
+
+font-size:12px;
+
+}
+
+
+
+.cart-popup a:hover{
+
+background:white;
+
+color:#b300ff;
+
+}
+
+
+
+#cart-count{
+
+
+position:absolute;
+
+top:-8px;
+
+right:-8px;
+
+background:red;
+
+color:white;
+
+font-size:12px;
+
+width:22px;
+
+height:22px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+
+}
+
+
+
+@media(max-width:500px){
+
+.cart-popup{
+
+width:90%;
+
+right:-100%;
+
+}
+
+
+
+.cart-popup.active{
+
+right:5%;
+
+}
+
+
+}

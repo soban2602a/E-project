@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>BrightWorld LED Lights | Chandeliers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    body{
+    background:#000;
+    color:#fff;
+}
+html,
+body{
+    overflow-x:hidden;
+}
+    .navbar{
+    background:#000 !important;
+    border-bottom:2px solid #b300ff;
+    padding:15px 0; 
+}
+
+
+.logo img{
+    height:100px;   
+}
+
+.nav-link{
+    color:#b300ff !important;
+    font-weight:500;
+    margin:0 8px;
+}
+
+.nav-link:hover{
+    color:#fff !important;
+}
+
+
+.dropdown-menu{
+    background:#111;
+}
+.dropdown-item{
+    color:#b300ff;
+}
+.dropdown-item:hover{
+    background:#b300ff;
+    color:#fff;
+}
+.theme-btn{
+    background:#b300ff;
+    color:white !important;
+    border:2px solid #b300ff;
+    border-radius:25px;
+    padding:8px 20px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.theme-btn:hover{
+    background:white;
+    color:#b300ff !important;
+    transform:translateY(-3px);
+    box-shadow:0 0 15px #b300ff;
+}
+
+.cart-btn{
+    width:50px;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:#b300ff;
+    border:2px solid #b300ff;
+    border-radius:50%;
+    background:#111;
+    transition:all .4s ease;
+    font-size:20px;
+}
+
+.cart-btn:hover{
+    background:#b300ff;
+    color:#fff;
+    transform:translateY(-5px) scale(1.08);
+    box-shadow:0 0 18px rgba(179,0,255,.8);
+}
+
+.cart-btn .badge{
+    font-size:12px;
+    padding:5px 7px;
+    border:2px solid #111;
+}
+
+.card{
+    background:#333;
+    border:5px solid #333;
+    height:100%;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-title{
+    font-size:24px;
+    color:#fff;
+}
+
+.card-body{
+    color:#fff;
+}
+
+.price{
+    color:#b300ff;
+    font-size:20px;
+    text-decoration:none;
+}
+
+.price:hover{
+    color:#fff;
+}
+
+@media(max-width:768px){
+
+.card-title{
+    font-size:20px;
+}
+
+.card img{
+    height:220px;
+}
+
+}
+@media(max-width:768px){
+
+
+h1{
+    font-size:30px;
+}
+
+.social-icons a{
+    width:40px;
+    height:40px;
+    font-size:16px;
+}
+
+.footer{
+    text-align:center;
+}
+
+}
+.footer{
+    background:#090909;
+    padding:70px 0 25px;
+    border-top:2px solid #a200ff;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:40px;
+}
+
+.footer-box h2{
+    color:#b300ff;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.footer-box h3{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.footer-box p{
+    color:#bbb;
+    line-height:28px;
+}
+
+.footer-box a{
+    display:block;
+    color:#bbb;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.4s;
+}
+
+.footer-box a i{
+    color:#b300ff;
+    width:25px;
+}
+
+.footer-box a:hover{
+    color:#b300ff;
+    padding-left:8px;
+}
+
+.footer-box p i{
+    color:#b300ff;
+    margin-right:10px;
+}
+
+.feedback-btn{
+    margin-top:15px;
+    background:#b300ff;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.4s;
+    font-weight:600;
+}
+
+.feedback-btn:hover{
+    background:#fff;
+    color:#b300ff;
+    transform:translateY(-5px);
+}
+
+.social-icons{
+    text-align:center;
+    margin:45px 0 25px;
+}
+
+.social-icons a{
+    width:50px;
+    height:50px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:#fff;
+    border:2px solid #b300ff;
+    border-radius:50%;
+    margin:0 8px;
+    text-decoration:none;
+    transition:.4s;
+    font-size:20px;
+}
+
+.social-icons a:hover{
+    background:#b300ff;
+    color:#fff;
+    transform:translateY(-8px) scale(1.1);
+    box-shadow:0 0 20px #b300ff;
+}
+
+.footer hr{
+    border-color:#333;
+    margin:20px 0;
+}
+
+.copyright{
+    text-align:center;
+    color:#999;
+    margin:0;
+}
+
+</style>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+
+</head>
+<body>
+  <div id="main-content">
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container-fluid">
+
+<a class="navbar-brand logo" href="#">
+<img src="./image/logo.png" alt="Logo">
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav mx-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">HOME</a>
+</li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+COLLECTION
+</a>
+
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="./indoorlights.html">INDOOR LIGHTS</a></li>
+<li><a class="dropdown-item" href="./outdoorlights.html">OUTDOOR LIGHTS</a></li>
+<li><a class="dropdown-item" href="./chandeliers.html">CHANDELIERS</a></li>
+<li><a class="dropdown-item" href="./wall lights.html">WALL LIGHTS</a></li>
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="./product.html">PRODUCT</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="aboutus.html">ABOUT</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contactus.html">CONTACT</a>
+</li>
+
+</ul>
+<div class="d-flex ms-2">
+
+    <a href="login.html" class="btn theme-btn btn-sm me-2">
+        Login
+    </a>
+
+    <a href="register.html" class="btn theme-btn btn-sm">
+        Register
+    </a>
+
+</div>
+
+
+<div class="d-flex ms-3 me-2">
+<a href="cart.html"
+class="btn btn-outline-light position-relative cart-btn"
+onclick="return openCart(event)">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge bg-danger">
+0
+</span>
+
+</a>
+</div>
+
+</div>
+
+</div>
+</nav>
+  <h1 class="text-center my-5" style="color:#b300ff;">CHANDELIERS</h1>
+
+<div class="container">
+
+<div class="row g-4">
+
+    <!-- CARD -->
+<!-- CARD 1 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CHAN.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">SALT CHANDELIERS</h5>
+            <p>Size : 600mm</p>
+            <p>Material : Metal & Acrylic</p>
+            <p>Wire : Adjustable</p>
+            <span class="price-tag">$300</span>
+            <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- CARD 2 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CHAN2.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">BLACK WOOD CHANDELIERS</h5>
+            <p>Wire : Adjustable</p>
+            <p>Material : Metal + Acrylic + Wood</p>
+            <p>Size : 500mm</p>
+            <span class="price-tag">$350</span>
+           <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- CARD 3 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CHAN3.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">EUROPEAN CHANDELIERS</h5>
+            <p>Size : 700mm</p>
+            <p>Material : Metal & Acrylic</p>
+            <span class="price-tag">$450</span>
+           <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- CARD 4 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CAN4.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">UNIVERSAL CHANDELIERS</h5>
+            <p>Size : 600mm</p>
+            <p>Material : Metal & Acrylic</p>
+            <p>Wire : Adjustable</p>
+            <span class="price-tag">$450</span>
+          <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+    </div>
+</div>
+
+
+<!-- CARD 5 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CAN5.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">ECLIPSE CHANDELIERS</h5>
+            <p>Wire : Adjustable</p>
+            <p>Material : Metal + Acrylic + Wood</p>
+            <p>Size : 500mm</p>
+  <span class="price-tag">$450</span>
+          <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- CARD 6 -->
+<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+    <div class="card">
+        <img src="./image/CHAN6.avif" class="card-img-top">
+        <div class="card-body">
+            <h5 class="card-title">FLYING CHANDELIERS</h5>
+            <p>Size : 600mm</p>
+            <p>Material : Metal & Acrylic</p>
+            <span class="price-tag">$450</span>
+         <button class="btn btn-link price p-0 add-to-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+</div>
+</div>
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-content">
+
+            <!-- Logo -->
+            <div class="footer-box">
+                <h2>BrightWorld</h2>
+                <p>
+                    Premium LED Lighting Solutions for Homes,
+                    Offices & Commercial Projects.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+
+                <a href="#"><i class="fa-solid fa-house"></i> HOME</a>
+                <a href="#"><i class="fa-solid fa-layer-group"></i>COLLECTION</a>
+                <a href="#"><i class="fa-solid fa-image"></i>ABOUT US</a>
+                <a href="#"><i class="fa-solid fa-circle-info"></i>CONTACT US</a>
+                <a href="#"><i class="fa-solid fa-phone"></i>FEEDBACK</a>
+
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-box">
+                <h3>Contact</h3>
+
+                <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+
+                <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+
+                <p><i class="fa-solid fa-envelope"></i> info@brightworld.com</p>
+
+            </div>
+
+            <!-- Feedback -->
+            <div class="footer-box">
+                <h3>Feedback</h3>
+
+                <p>We'd love to hear your thoughts.</p>
+
+                <button class="feedback-btn">
+                    <i class="fa-solid fa-comment-dots"></i>
+                    Give Feedback
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            <a href="#"><i class="fab fa-youtube"></i></a>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © ANAS 2026 BrightWorld LED Lights | All Rights Reserved
+        </p>
+
+    </div>
+</footer>
+
+
+
+
+<script src="script.js"></script>
+<script src="cart.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>

@@ -1,0 +1,48 @@
+@media (max-width:991px){
+
+.navbar-collapse{
+    text-align:center;
+}
+
+.theme-btn{
+    width:100%;
+    margin:8px 0;
+}
+
+.cart-btn{
+    margin:15px auto;
+}
+
+}
+
+@media (max-width:768px){
+
+.logo img{
+    height:80px;
+}
+
+.card img{
+    height:220px;
+}
+
+.card-title{
+    font-size:18px;
+}
+
+.footer{
+    text-align:center;
+}
+
+}
+
+@media (max-width:576px){
+
+.logo img{
+    height:65px;
+}
+
+.card img{
+    height:190px;
+}
+
+}
