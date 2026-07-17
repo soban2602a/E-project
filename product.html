@@ -176,6 +176,79 @@ h1{
     text-align:center;
 }
 
+/* Pagination */
+
+.pagination-box{
+    margin-top:50px;
+}
+
+
+#page-numbers button,
+#prev,
+#next{
+
+    border:2px solid #b300ff;
+    color:#b300ff;
+    background:#111;
+    font-weight:600;
+    border-radius:25px;
+    padding:8px 18px;
+    transition:.3s;
+
+}
+
+
+#page-numbers button:hover,
+#prev:hover,
+#next:hover{
+
+    background:#b300ff;
+    color:white;
+    box-shadow:0 0 15px #b300ff;
+    transform:translateY(-3px);
+
+}
+
+
+/* Active Page */
+
+#page-numbers button.active{
+
+    background:#b300ff;
+    color:white;
+    box-shadow:0 0 15px #b300ff;
+
+}
+
+
+/* Disabled Button */
+
+#prev:disabled,
+#next:disabled{
+
+    opacity:.4;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+
+}
+
+
+/* Mobile Responsive */
+
+@media(max-width:576px){
+
+    #page-numbers button,
+    #prev,
+    #next{
+
+        padding:6px 12px;
+        font-size:14px;
+        margin:3px;
+
+    }
+
+}
 }
 .footer{
     background:#090909;
@@ -377,11 +450,11 @@ onclick="return openCart(event)">
 
 <div class="container">
 
-<div class="row g-4">
+<div class="row g-4" id="product-list">
 
     <!-- CARD -->
 <!-- CARD 1 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CHAN.avif" class="card-img-top">
         <div class="card-body">
@@ -399,7 +472,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 2 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CHAN2.avif" class="card-img-top">
         <div class="card-body">
@@ -417,7 +490,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 3 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CHAN3.avif" class="card-img-top">
         <div class="card-body">
@@ -434,7 +507,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 4 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CAN4.avif" class="card-img-top">
         <div class="card-body">
@@ -453,7 +526,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 5 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CAN5.avif" class="card-img-top">
         <div class="card-body">
@@ -471,7 +544,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 6 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/CHAN6.avif" class="card-img-top">
         <div class="card-body">
@@ -487,7 +560,7 @@ onclick="return openCart(event)">
 </div>
 
    <!-- CARD 7 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/ChatGPT Image Jun 30, 2026, 01_46_19 PM.png" class="card-img-top">
         <div class="card-body">
@@ -506,7 +579,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 8 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/ChatGPT Image Jul 1, 2026, 01_02_36 PM.png" class="card-img-top">
         <div class="card-body">
@@ -525,7 +598,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 9 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/photo-1540932239986-30128078f3c5.avif" class="card-img-top">
         <div class="card-body">
@@ -543,7 +616,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 10 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/indoor10.avif" class="card-img-top">
         <div class="card-body">
@@ -562,7 +635,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 11 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/ind12.avif" class="card-img-top">
         <div class="card-body">
@@ -581,7 +654,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 12 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/ind13.avif" class="card-img-top">
         <div class="card-body">
@@ -597,7 +670,7 @@ onclick="return openCart(event)">
     </div>
 </div>
    <!-- CARD 13 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/OUT1.avif" class="card-img-top">
         <div class="card-body">
@@ -616,7 +689,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 14 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/out 2.avif" class="card-img-top">
         <div class="card-body">
@@ -635,7 +708,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 15 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/out3.avif" class="card-img-top">
         <div class="card-body">
@@ -653,7 +726,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 16 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/out4.avif" class="card-img-top">
         <div class="card-body">
@@ -672,7 +745,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 17 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/out 5.avif" class="card-img-top" alt="Bowl Lights">
         <div class="card-body">
@@ -691,7 +764,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 18 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/out6.avif" class="card-img-top" alt="Blue Corn Lights">
         <div class="card-body">
@@ -707,7 +780,7 @@ onclick="return openCart(event)">
     </div>
 </div>
     <!-- CARD 19 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL1.avif" class="card-img-top" alt="Rings Lights">
         <div class="card-body">
@@ -726,7 +799,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 20 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL2.avif" class="card-img-top" alt="Ring Lights">
         <div class="card-body">
@@ -745,7 +818,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 21 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL3.avif" class="card-img-top" alt="Bold Lights">
         <div class="card-body">
@@ -763,7 +836,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 22 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL4.avif" class="card-img-top" alt="Merjnal Lights">
         <div class="card-body">
@@ -782,7 +855,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 23 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL5.avif" class="card-img-top" alt="Black Dots Lights">
         <div class="card-body">
@@ -800,7 +873,7 @@ onclick="return openCart(event)">
 
 
 <!-- CARD 24 -->
-<div class="col-12 col-sm-6 col-md-4 col-lg-3">
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 product">
     <div class="card">
         <img src="./image/WALL6.avif" class="card-img-top" alt="Moon Lights">
         <div class="card-body">
@@ -815,7 +888,19 @@ onclick="return openCart(event)">
         </div>
     </div>
 </div>
+<div class="pagination-box text-center my-5">
 
+<button id="prev" class="btn btn-outline-light">
+Previous
+</button>
+
+<div id="page-numbers" class="d-inline mx-3"></div>
+
+<button id="next" class="btn btn-outline-light">
+Next
+</button>
+
+</div>
 </div>
 </div>
 <footer class="footer">
@@ -901,7 +986,149 @@ onclick="return openCart(event)">
 
 <script src="script.js"></script>
 <script src="cart.js"></script>
+<script>
+    /* Pagination */
 
+    let products = document.querySelectorAll(".product");
+
+let currentPage = 1;
+let productsPerPage = 8;
+
+let totalPages = Math.ceil(products.length / productsPerPage);
+
+let pageNumbers = document.getElementById("page-numbers");
+let next = document.getElementById("next");
+let prev = document.getElementById("prev");
+
+
+// page numbers create
+function createPages(){
+
+    pageNumbers.innerHTML="";
+
+    for(let i=1; i<=totalPages; i++){
+
+        let btn = document.createElement("button");
+
+        btn.innerHTML = i;
+        btn.className = "btn btn-outline-light mx-1";
+
+        btn.onclick = function(){
+
+            currentPage = i;
+            showProducts();
+
+        }
+
+        pageNumbers.appendChild(btn);
+
+    }
+
+}
+
+
+// products show
+function showProducts(){
+
+    products.forEach((product,index)=>{
+
+        if(
+            index >= (currentPage-1)*productsPerPage &&
+            index < currentPage*productsPerPage
+        ){
+
+            product.style.display="block";
+
+        }
+        else{
+
+            product.style.display="none";
+
+        }
+
+    });
+
+
+    prev.disabled = currentPage === 1;
+    next.disabled = currentPage === totalPages;
+
+
+    updateActive();
+
+}
+
+
+
+// active page color
+function updateActive(){
+
+    let buttons = pageNumbers.querySelectorAll("button");
+
+    buttons.forEach((btn,index)=>{
+
+        if(index+1 === currentPage){
+
+            btn.style.background="#b300ff";
+            btn.style.color="white";
+
+        }
+        else{
+
+            btn.style.background="";
+            btn.style.color="";
+
+        }
+
+    });
+
+}
+function updateActive(){
+
+    let buttons = pageNumbers.querySelectorAll("button");
+
+    buttons.forEach((btn,index)=>{
+
+        btn.classList.remove("active");
+
+        if(index+1 === currentPage){
+            btn.classList.add("active");
+        }
+
+    });
+
+}
+
+
+// next button
+next.onclick=function(){
+
+    if(currentPage < totalPages){
+
+        currentPage++;
+        showProducts();
+
+    }
+
+}
+
+
+// previous button
+prev.onclick=function(){
+
+    if(currentPage > 1){
+
+        currentPage--;
+        showProducts();
+
+    }
+
+}
+
+
+
+createPages();
+showProducts();
+</script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
 </body>
 </html>
