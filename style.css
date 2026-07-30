@@ -814,3 +814,20 @@ right:5%;
 
 
 }
+
+.user-name{
+    color:#b300ff;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.user-name i{
+    color:#b300ff;
+}
+.user-name:hover{
+    color:#fff;
+    text-shadow:0 0 10px #b300ff;
+    transition:.3s;
+}

@@ -358,7 +358,6 @@ let user=JSON.parse(localStorage.getItem("user"));
 
 
 
-
 if(user==null){
 
 
@@ -391,8 +390,8 @@ if(email == user.email && password == user.password){
 
 
 
-localStorage.setItem("login","true");
-
+localStorage.setItem("login", "true");
+localStorage.setItem("currentUser", JSON.stringify(user));
 
 
 Swal.fire({
